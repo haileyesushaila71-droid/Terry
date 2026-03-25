@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Experience | UX/UI</title>
+    <meta name="description" content="A world-class, ultra-modern web experience.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="loader" class="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" aria-label="Home">NEXUS.</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#portfolio">Work</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-content reveal">
+            <h1 class="hero-title">Design that <span>Defines</span> the Future.</h1>
+            <p class="hero-subtitle">Minimalist architecture. Uncompromising performance. Crafted for the bold.</p>
+            <div class="hero-actions">
+                <a href="#portfolio" class="btn btn-primary btn-ripple">Explore Work</a>
+                <a href="#contact" class="btn btn-secondary btn-ripple">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Engineered for Excellence</h2>
+                <p>Every pixel calibrated to a strict 8-point grid.</p>
+            </div>
+            <div class="grid features-grid">
+                <div class="card glass-card reveal">
+                    <div class="icon">⚡</div>
+                    <h3>Blazing Fast</h3>
+                    <p>Optimized vanilla code ensures zero layout shifts and instant load times.</p>
+                </div>
+                <div class="card glass-card reveal" style="transition-delay: 0.1s;">
+                    <div class="icon">🛡️</div>
+                    <h3>Bank-Grade UI</h3>
+                    <p>Clarity and trust built into the visual hierarchy, inspired by top fintech.</p>
+                </div>
+                <div class="card glass-card reveal" style="transition-delay: 0.2s;">
+                    <div class="icon">✨</div>
+                    <h3>Micro-Interactions</h3>
+                    <p>Fluid transitions and physics-based animations that delight users.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h2 class="section-header reveal">Selected Works</h2>
+            <div class="grid portfolio-grid">
+                <div class="portfolio-item glass-card reveal">
+                    <div class="portfolio-img bg-1"></div>
+                    <div class="portfolio-info">
+                        <h4>Aero Dynamic</h4>
+                        <p>Web Application</p>
+                    </div>
+                </div>
+                <div class="portfolio-item glass-card reveal" style="transition-delay: 0.1s;">
+                    <div class="portfolio-img bg-2"></div>
+                    <div class="portfolio-info">
+                        <h4>Fintech Flow</h4>
+                        <p>Dashboard UI</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-header reveal">Transparent Pricing</h2>
+            <div class="grid pricing-grid">
+                <div class="card pricing-card reveal">
+                    <h3>Essential</h3>
+                    <div class="price">$49<span>/mo</span></div>
+                    <ul>
+                        <li>Component Library</li>
+                        <li>Standard Support</li>
+                    </ul>
+                    <button class="btn btn-secondary btn-ripple w-100">Select Plan</button>
+                </div>
+                <div class="card pricing-card premium-card reveal" style="transition-delay: 0.1s;">
+                    <div class="badge">Most Popular</div>
+                    <h3>Pro</h3>
+                    <div class="price">$99<span>/mo</span></div>
+                    <ul>
+                        <li>Everything in Essential</li>
+                        <li>Advanced Animations</li>
+                        <li>Priority Support</li>
+                    </ul>
+                    <button class="btn btn-primary btn-ripple w-100">Select Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container reveal">
+            <h2 class="section-header">Let's Build Something</h2>
+            <form id="contact-form" class="glass-card form-container">
+                <div class="input-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required placeholder="John Doe">
+                </div>
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="john@example.com">
+                </div>
+                <div class="input-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" required placeholder="How can we help?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-ripple w-100">Send Message</button>
+                <div id="form-status" class="form-status"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="brand">NEXUS.</div>
+                <p>&copy; 2026 Nexus Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
